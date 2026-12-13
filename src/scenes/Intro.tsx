@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { GlowHeart, Starfield } from "../components/Decor";
-import { NICKNAME } from "../config";
 
-const GREETING = `Chào ${NICKNAME}...`;
+const GREETING = "heluu Quynh Nhuu nhaa...";
 const BODY = " Có một góc nhỏ anh đã dành riêng cho em ở đây. Hãy đi cùng anh một đoạn nhé.";
 const FULL = GREETING + BODY;
 
