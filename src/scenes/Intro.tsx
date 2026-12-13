@@ -4,7 +4,7 @@ import { GlowHeart, Starfield } from "../components/Decor";
 import { NICKNAME } from "../config";
 
 const GREETING = `Chào ${NICKNAME}...`;
-const BODY = " Có một góc nhỏ anh đã dành riêng cho em ở đây. Hãy đeo tai nghe (hoặc bật nhỏ loa) và đi cùng anh một đoạn nhé.";
+const BODY = " Có một góc nhỏ anh đã dành riêng cho em ở đây. Hãy đi cùng anh một đoạn nhé.";
 const FULL = GREETING + BODY;
 
 export default function Intro({ onStart }: { onStart: () => void }) {
